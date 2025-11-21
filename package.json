@@ -7,11 +7,11 @@
   "main": "index.js",
   "preferGlobal": true,
   "repository": "",
-  "version": "1.0.0",
+  "version": "1.0-SNAPSHOT",
   "jdeploy": {
     "jdk": false,
     "javaVersion": "21",
-    "jar": "target/Prueba-1.0-SNAPSHOT.jar",
+    "jar": "target\\Prueba-1.0-SNAPSHOT.jar",
     "javafx": false,
     "title": "Prueba",
     "buildCommand": [
